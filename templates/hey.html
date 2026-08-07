@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block montitre %}
+debut de mes mots: welcome to backend secrets
+{% endblock %}
+{% block content %}
+<h1># city-street-front-end-back-end</h1>
+{% for x in users | reverse %}
+ <li>{{ x["first_name"]  }}</li>
+
+{% endfor %} 
+fin de mes mots : chercher les secrets des magasins/entreprise de ta ville  et postule pour une entreprise ou un magasin
+{% endblock %}
+{% block liens %}
+<a href="/">welcome</a>
+{% endblock %}
+<a href="/add_one_country"> add one country</a><a href="/add_one_city"> add one city</a><a href="/add_one_street"> add one street</a><a href="/add_one_shop"> add one shop</a><a href="/add_one_backendsecret"> add one backendsecret</a><a href="/add_one_frontendsecret"> add one frontendsecret</a><a href="/add_one_joboffer"> add one joboffer</a><a href="/add_one_user"> add one user</a><a href="/add_one_jobofferapply"> add one jobofferapply</a>
